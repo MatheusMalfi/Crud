@@ -2,6 +2,10 @@
 
 Aplicacao frontend desenvolvida com Angular para demonstrar a implementacao de um CRUD completo de usuarios, com interface em Angular Material e persistencia de dados no Firebase.
 
+## Demo
+
+- Aplicacao publicada: https://crud-users-malfi.web.app
+
 ## Funcionalidades
 
 - Cadastro de usuarios
@@ -50,6 +54,18 @@ Aplicacao disponivel em http://localhost:4200.
 ```bash
 npm run build
 ```
+
+## Deploy
+
+### Publicar no Firebase Hosting
+
+```bash
+npm run build
+firebase login
+firebase deploy
+```
+
+O deploy utiliza o projeto padrao configurado em .firebaserc e publica os arquivos gerados em dist/crud-usuarios/browser.
 
 ## Configuracao
 
