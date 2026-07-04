@@ -1,27 +1,74 @@
-# CrudUsuarios
+# CRUD de Usuarios
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.11.
+Aplicacao frontend desenvolvida com Angular para demonstrar a implementacao de um CRUD completo de usuarios, com interface em Angular Material e persistencia de dados no Firebase.
 
-## Development server
+## Funcionalidades
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- Cadastro de usuarios
+- Listagem de usuarios em tabela com paginacao e ordenacao
+- Busca/filtro de usuarios
+- Visualizacao detalhada em modal
+- Edicao de usuarios
+- Exclusao de usuarios
+- Navegacao entre login, home e tela de CRUD
 
-## Code scaffolding
+## Tecnologias
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- Angular 17
+- TypeScript
+- Angular Material
+- Bootstrap
+- Firebase / Firestore
+- SCSS
 
-## Build
+## Estrutura
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+- Tela de login
+- Tela inicial
+- Tela de CRUD com tabela e acoes
+- Service para integracao com Firestore
+- Componentes reutilizaveis de interface
 
-## Running unit tests
+## Como executar
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+### 1. Instalar dependencias
 
-## Running end-to-end tests
+```bash
+npm install
+```
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+### 2. Rodar em desenvolvimento
 
-## Further help
+```bash
+npm start
+```
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+Aplicacao disponivel em http://localhost:4200.
+
+### 3. Gerar build
+
+```bash
+npm run build
+```
+
+## Configuracao
+
+As configuracoes do Firebase estao nos arquivos de ambiente:
+
+- src/environments/environment.ts
+- src/environments/environment.development.ts
+
+## Objetivo
+
+Este projeto foi criado com foco em portfólio e demonstracao pratica de conhecimento em:
+
+- componentizacao
+- rotas
+- formularios
+- manipulacao de estado local
+- consumo e persistencia de dados
+- organizacao de aplicacao Angular
+
+## Autor
+
+Matheus Malfi Gonzaga
